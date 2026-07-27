@@ -6,6 +6,13 @@ body {
     background-color: #f4f4f9;
     color: #333;
 }
+
+body h1
+{
+    font-family: Arial, sans-serif;
+    padding: 20px 30px;
+    color: #35495e;
+}
 header {
     background-color: #35495e;
     color: #fff;
@@ -27,8 +34,8 @@ nav a:hover {
     text-decoration: underline;
 }
 .container {
-    max-width: 500px;
-    margin: 30px auto;
+    max-width: 600px; /*Ширина блока моего*/
+    margin: 30px auto; /*Оступ сверху и снизу*/
     padding: 30px;
     background: #fff;
     border-radius: 2px;
