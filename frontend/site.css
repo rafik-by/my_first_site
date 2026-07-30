@@ -20,19 +20,45 @@ header {
     text-align: center;
 }
 nav {
-    background: #41b883;
-    padding: 5px;
-    text-align: center;
+    background: blanchedalmond;
+    padding: 10px 20px;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
 }
 nav a {
-    color: white;
+    color: #35495e;
     text-decoration: none;
+    border-radius: 10px;
+    padding: 2px 3px;
     margin: 0 15px;
     font-weight: bold;
 }
+
 nav a:hover {
-    text-decoration: underline;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
 }
+
+nav a:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+nav div {
+    background: cornflowerblue;
+    border-radius:  10px;
+    max-width: max-content;
+
+}
+nav div a:hover {
+    outline: none;
+
+    padding: 4px;
+    border-radius: 15px;
+    background: aliceblue;
+}
+
 .container {
     max-width: 600px; /*Ширина блока моего*/
     margin: 30px auto; /*Оступ сверху и снизу*/
