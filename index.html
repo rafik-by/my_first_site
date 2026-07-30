@@ -16,12 +16,27 @@
 
         <link rel="stylesheet" href="frontend/site.css">
         <link rel="stylesheet" href="frontend/news/news.css">
+        <link rel="stylesheet" href="frontend/menu/menuHidden.css">
 
     </head>
     <body>
 
         <nav>
-            <a href = "">Бла</a>
+            <div class = "menu-wrapper">
+                <button id = "menu-trigger-button" class = "menu-btn">☰</button>
+                <div id = "menu-container" class = "menu-container-hide">
+                    <ul class = "menu-list" id = "menu-list">
+                        <li><a href = "">Новости</a></li>
+                        <li><a href = "">Профиль</a></li>
+                        <li><a href = "">Найти</a></li>
+                        <li><a href = "">Комнаты</a></li>
+                        <hr class="menu-separator">
+                        <li><a href = "">Настройки</a></li>>
+
+                    </ul>
+                </div>
+            </div>
+
 
             <div>
             <a href="#hello">Всем дарова</a>
@@ -68,9 +83,9 @@
 
 
 
-        <div class="list-author">
+        <!--<div class="list-author">
             <select></select>>
-        </div>
+        </div>-->
 
         <div id="interactive">
             <h2>Интерактив на TypeScript</h2>
@@ -83,5 +98,6 @@
         </footer>
         <script src="frontend/buttons/newTS.js"></script>
         <script src="frontend/news/NewsTS.js"></script>
+        <script src="frontend/menu/hiddenMenu.js"></script>
     </body>
 </html>
