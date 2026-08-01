@@ -1,0 +1,15 @@
+body
+{
+    margin: 50px 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 100px ;
+
+}
+
+
+.register-container {
+    background: #35495e;
+    padding: 100px 200px;
+}
